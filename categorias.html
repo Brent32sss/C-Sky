@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14232B">
+    <title>Categorías | C-Sky</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 (solo grid + utilidades, sin reboot para no alterar estilos propios) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Tailwind CSS (CDN): prefijo tw- y sin preflight para no chocar con estilos.css -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } };</script>
+    <link rel="stylesheet" href="Css/estilos.css">
+    <link rel="icon" type="image/png" href="img/fonicon.png">
+</head>
+
+<body>
+    <p class="aviso">Envío gratis por compras mayores a $80</p>
+    <header class="cabecera">
+        <a class="logo" href="index.html">
+            <img src="img/store.png" alt="Icono Tienda" class="icono-tienda jello-horizontal">
+            <span>C-SKY</span>
+        </a>
+        <button class="hamburguesa" id="btn-menu" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu"><span></span><span></span><span></span></button>
+        <nav class="menu" id="menu"><a href="index.html" data-nav="index.html">Inicio</a><a href="novedades.html"
+                data-nav="novedades.html">Novedades</a><a href="categorias.html"
+                data-nav="categorias.html">Categorías</a><a href="accesorios.html"
+                data-nav="accesorios.html">Accesorios</a><a href="calzado.html" data-nav="calzado.html">Calzado</a>
+        </nav>
+        <div class="acciones-cabecera"><a class="icono-enlace" href="cuenta.html" aria-label="Mi cuenta"><span
+                    class="texto-cuenta">Mi cuenta</span> ♙</a><a class="icono-enlace" href="carrito.html"
+                data-bs-toggle="offcanvas" data-bs-target="#panelCarrito" aria-controls="panelCarrito"
+                aria-label="Carrito de compra">Carrito <span class="contador-carrito" data-contador-carrito>0</span></a>
+        </div>
+    </header>
+    <main>
+        <section class="pagina-encabezado">
+            <h1 class="pagina-titulo">Colección de verano</h1>
+            <p>Explora las colecciones de C-Sky y encuentra lo que necesitas para el verano.</p>
+        </section>
+        <section class="seccion">
+            <div class="categorias"><a class="categoria" href="novedades.html">
+                    <div class="categoria__media"><img src="img/novedades.jpg" alt="Categoría Novedades" loading="lazy">
+                    </div>
+                    <h3>Novedades</h3><span>Lo último de la temporada →</span>
+                </a><a class="categoria" href="accesorios.html">
+                    <div class="categoria__media"><img src="img/gorra2.jpg" alt="Categoría Accesorios" loading="lazy">
+                    </div>
+                    <h3>Accesorios</h3><span>Completa tu look →</span>
+                </a><a class="categoria" href="calzado.html">
+                    <div class="categoria__media"><img src="img/sandaliass.jpg" alt="Categoría Calzado" loading="lazy">
+                    </div>
+                    <h3>Calzado</h3><span>Pasos cómodos para el verano →</span>
+                </a><a class="categoria" href="tops.html">
+                    <div class="categoria__media"><img src="img/Tops.jpg" alt="Categoría Tops" loading="lazy"></div>
+                    <h3>Tops</h3><span>Prendas frescas para combinar →</span>
+                </a><a class="categoria" href="vestidos.html">
+                    <div class="categoria__media"><img src="img/vestidos.jpg" alt="Categoría Vestidos" loading="lazy">
+                    </div>
+                    <h3>Vestidos</h3><span>Looks ligeros y versátiles →</span>
+                </a><a class="categoria" href="shorts.html">
+                    <div class="categoria__media"><img src="img/shorts.jpg" alt="Categoría Shorts" loading="lazy"></div>
+                    <h3>Shorts</h3><span>Comodidad para días soleados →</span>
+                </a><a class="categoria" href="camisas.html">
+                    <div class="categoria__media"><img src="img/camisas.jpg" alt="Categoría Camisas" loading="lazy">
+                    </div>
+                    <h3>Camisas</h3><span>Básicos de lino y algodón →</span>
+                </a><a class="categoria" href="bottoms.html">
+                    <div class="categoria__media"><img src="img/pantalon.jpg" alt="Categoría Bottoms" loading="lazy">
+                    </div>
+                    <h3>Bottoms</h3><span>Pantalones y prendas inferiores →</span>
+                </a></div>
+        </section>
+    </main>
+    <footer class="pie">
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Acerca de C-Sky</h3><a href="index.html#nosotros">Quiénes somos</a><a
+                href="mailto:contacto@c-sky.demo">Contáctanos</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>¿Necesitas ayuda?</h3><a href="pedido.html">Finalizar compra</a><a href="carrito.html">Carrito de
+                compra</a><a href="cuenta.html">Mi cuenta</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Compra por estilo</h3><a href="tops.html">Tops</a><a href="camisas.html">Camisas</a><a
+                href="shorts.html">Shorts</a><a href="vestidos.html">Vestidos</a>
+        </div>
+    </footer>
+    <p class="copyright">© 2026 C-Sky. Tienda de demostración educativa.</p>
+    <!-- Bootstrap Offcanvas: carrito rápido -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="panelCarrito" aria-labelledby="panelCarritoTitulo">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="panelCarritoTitulo">Tu carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div class="carrito-lista" data-carrito-lista></div>
+            <div class="mt-auto pt-3 border-top">
+                <div class="carrito-total"><span>Total</span><span data-total-carrito>$0.00</span></div>
+                <div class="d-grid gap-2">
+                    <a class="btn btn-dark" href="pedido.html" data-continuar-compra>Continuar compra</a>
+                    <a class="btn btn-outline-dark" href="carrito.html">Ver carrito completo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

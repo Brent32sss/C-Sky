@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../C-Sky"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "C-SKY 5"
+	}
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14232B">
+    <title>Camisas | C-Sky</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 (solo grid + utilidades, sin reboot para no alterar estilos propios) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Tailwind CSS (CDN): prefijo tw- y sin preflight para no chocar con estilos.css -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } };</script>
+    <link rel="stylesheet" href="Css/estilos.css">
+    <link rel="icon" type="image/png" href="img/fonicon.png">
+</head>
+
+<body>
+    <p class="aviso">Envío gratis por compras mayores a $80</p>
+    <header class="cabecera">
+        <a class="logo" href="index.html">
+            <img src="img/store.png" alt="Icono Tienda" class="icono-tienda jello-horizontal">
+            <span>C-SKY</span>
+        </a>
+        <button class="hamburguesa" id="btn-menu" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu"><span></span><span></span><span></span></button>
+        <nav class="menu" id="menu"><a href="index.html" data-nav="index.html">Inicio</a><a href="novedades.html"
+                data-nav="novedades.html">Novedades</a><a href="categorias.html"
+                data-nav="categorias.html">Categorías</a><a href="accesorios.html"
+                data-nav="accesorios.html">Accesorios</a><a href="calzado.html" data-nav="calzado.html">Calzado</a>
+        </nav>
+        <div class="acciones-cabecera"><a class="icono-enlace" href="cuenta.html" aria-label="Mi cuenta"><span
+                    class="texto-cuenta">Mi cuenta</span> ♙</a><a class="icono-enlace" href="carrito.html"
+                data-bs-toggle="offcanvas" data-bs-target="#panelCarrito" aria-controls="panelCarrito"
+                aria-label="Carrito de compra">Carrito <span class="contador-carrito" data-contador-carrito>0</span></a>
+        </div>
+    </header>
+    <main>
+        <section class="pagina-encabezado">
+            <p class="migas"><a href="index.html">Inicio</a> / Camisas</p>
+            <p class="sobrelinea">Colección de verano</p>
+            <h1 class="pagina-titulo">Camisas</h1>
+            <p>Camisas y polos frescos para un estilo relajado.</p>
+        </section>
+        <section class="seccion">
+            <div class="productos">
+                <article class="producto card border-0 bg-transparent">
+                    <div class="position-absolute top-0 start-0 m-2 z-2 d-flex flex-wrap gap-1 pe-none"><span
+                            class="badge text-bg-secondary">★ Destacado</span><span
+                            class="badge text-bg-primary">Nuevo</span></div>
+                    <a class="producto__foto card-img-top rounded-0" href="producto.html?producto=Camisa%20Brisa"
+                        aria-label="Ver Camisa Brisa"><img src="img/camisa.jpg" alt="Camisa Brisa" loading="lazy"></a>
+                    <div class="card-body px-0 pt-0 pb-2"><span
+                            class="badge rounded-pill text-bg-light border mt-2">Camisas</span>
+                        <h3 class="card-title">Camisa Brisa</h3>
+                        <p class="card-text">Lino suave, corte holgado</p>
+                        <p class="precio">$39</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-0 pt-0"><a
+                            class="btn btn-outline-dark btn-sm position-relative z-3"
+                            href="producto.html?producto=Camisa%20Brisa">Ver detalle</a><button type="button"
+                            class="btn btn-dark btn-sm position-relative z-3 ms-2" data-bs-toggle="modal"
+                            data-bs-target="#modalProducto" data-producto="Camisa Brisa">Vista rápida</button></div>
+                </article>
+                <article class="producto card border-0 bg-transparent">
+                    <div class="position-absolute top-0 start-0 m-2 z-2 d-flex flex-wrap gap-1 pe-none"><span
+                            class="badge text-bg-primary">Nuevo</span></div>
+                    <a class="producto__foto card-img-top rounded-0" href="producto.html?producto=Polo%20Costa"
+                        aria-label="Ver Polo Costa"><img src="img/polo.jpg" alt="Polo Costa" loading="lazy"></a>
+                    <div class="card-body px-0 pt-0 pb-2"><span
+                            class="badge rounded-pill text-bg-light border mt-2">Camisas</span>
+                        <h3 class="card-title">Polo Costa</h3>
+                        <p class="card-text">Polo básico y fresco</p>
+                        <p class="precio">$26</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 px-0 pt-0"><a
+                            class="btn btn-outline-dark btn-sm position-relative z-3"
+                            href="producto.html?producto=Polo%20Costa">Ver detalle</a><button type="button"
+                            class="btn btn-dark btn-sm position-relative z-3 ms-2" data-bs-toggle="modal"
+                            data-bs-target="#modalProducto" data-producto="Polo Costa">Vista rápida</button></div>
+                </article>
+            </div>
+            <div class="acciones-seccion"><a class="boton boton--borde" href="categorias.html">Ver todas las
+                    categorías</a></div>
+        </section>
+    </main>
+    <footer class="pie">
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Acerca de C-Sky</h3><a href="index.html#nosotros">Quiénes somos</a><a
+                href="mailto:contacto@c-sky.demo">Contáctanos</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>¿Necesitas ayuda?</h3><a href="pedido.html">Finalizar compra</a><a href="carrito.html">Carrito de
+                compra</a><a href="cuenta.html">Mi cuenta</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Compra por estilo</h3><a href="tops.html">Tops</a><a href="camisas.html">Camisas</a><a
+                href="shorts.html">Shorts</a><a href="vestidos.html">Vestidos</a>
+        </div>
+    </footer>
+    <p class="copyright">© 2026 C-Sky. Tienda de demostración educativa.</p>
+    <!-- Bootstrap Modal: vista rápida de producto (se llena desde el catálogo de script.js) -->
+    <div class="modal fade" id="modalProducto" tabindex="-1" aria-labelledby="modalProductoTitulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalProductoTitulo">Producto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-md-5"><img class="img-fluid" src="" alt="" data-modal-imagen></div>
+                        <div class="col-md-7">
+                            <span class="badge rounded-pill text-bg-light border mb-2" data-modal-categoria></span>
+                            <p class="mb-2" data-modal-descripcion></p>
+                            <p class="fs-4 fw-semibold mb-3" data-modal-precio></p>
+                            <p class="mb-1 small text-secondary">Tallas</p>
+                            <div class="d-flex flex-wrap gap-1 mb-3" data-modal-tallas></div>
+                            <p class="mb-1 small text-secondary">Colores</p>
+                            <div class="d-flex flex-wrap gap-1" data-modal-colores></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">Cerrar</button>
+                    <a class="btn btn-dark" href="#" data-modal-enlace>Ver detalle y comprar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Bootstrap Offcanvas: carrito rápido -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="panelCarrito" aria-labelledby="panelCarritoTitulo">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="panelCarritoTitulo">Tu carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div class="carrito-lista" data-carrito-lista></div>
+            <div class="mt-auto pt-3 border-top">
+                <div class="carrito-total"><span>Total</span><span data-total-carrito>$0.00</span></div>
+                <div class="d-grid gap-2">
+                    <a class="btn btn-dark" href="pedido.html" data-continuar-compra>Continuar compra</a>
+                    <a class="btn btn-outline-dark" href="carrito.html">Ver carrito completo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

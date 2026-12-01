@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14232B">
+    <title>Producto | C-Sky</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 (solo grid + utilidades, sin reboot para no alterar estilos propios) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Tailwind CSS (CDN): prefijo tw- y sin preflight para no chocar con estilos.css -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } };</script>
+    <link rel="stylesheet" href="Css/estilos.css">
+    <link rel="icon" type="image/png" href="img/fonicon.png">
+</head>
+
+<body>
+    <p class="aviso">Envío gratis por compras mayores a $80</p>
+    <header class="cabecera"><a class="logo" href="index.html">C-SKY</a>
+        <button class="hamburguesa" id="btn-menu" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu"><span></span><span></span><span></span></button>
+        <nav class="menu" id="menu"><a href="index.html" data-nav="index.html">Inicio</a><a href="novedades.html"
+                data-nav="novedades.html">Novedades</a><a href="categorias.html"
+                data-nav="categorias.html">Categorías</a><a href="accesorios.html"
+                data-nav="accesorios.html">Accesorios</a><a href="calzado.html" data-nav="calzado.html">Calzado</a>
+        </nav>
+        <div class="acciones-cabecera"><a class="icono-enlace" href="cuenta.html" aria-label="Mi cuenta"><span
+                    class="texto-cuenta">Mi cuenta</span> ♙</a><a class="icono-enlace" href="carrito.html"
+                data-bs-toggle="offcanvas" data-bs-target="#panelCarrito" aria-controls="panelCarrito"
+                aria-label="Carrito de compra">Carrito <span class="contador-carrito" data-contador-carrito>0</span></a>
+        </div>
+    </header>
+    <main>
+        <nav class="migas-producto" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> / <a
+                href="novedades.html">Tienda</a> / <span data-migas-nombre>Producto</span></nav>
+        <section class="detalle-producto" data-producto-detalle>
+            <div class="detalle-foto"><span class="detalle-etiqueta">Verano 2026</span><img data-imagen
+                    src="img/camisa.jpg" alt="Producto seleccionado"></div>
+            <div class="detalle-info">
+                <p class="sobrelinea">Colección C-Sky</p>
+                <h1 data-nombre>Camisa Brisa</h1>
+                <p data-descripcion></p>
+                <div class="detalle-precio-fila">
+                    <p class="detalle-precio" data-precio>$39</p><span>Envío gratis desde $80</span>
+                </div>
+                <div class="opciones-producto">
+                    <label>Color<select name="color" required>
+                            <option value="">Selecciona un color</option>
+                        </select></label>
+                    <label>Talla<select name="talla" required>
+                            <option value="">Selecciona una talla</option>
+                        </select></label>
+                </div>
+                <button class="boton" type="button" data-agregar>Añadir al carrito</button>
+                <p class="mensaje" aria-live="polite"></p>
+                <a class="texto-enlace" href="carrito.html">Ir al carrito →</a>
+                <ul class="detalle-garantias">
+                    <li>🚚 Envío a nivel nacional</li>
+                    <li>🔄 Cambios sin complicaciones</li>
+                    <li>🛡️ Productos 100% originales</li>
+                </ul>
+                <p class="nota-demo">La disponibilidad, el precio y el pedido son demostrativos.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="pie">
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Acerca de C-Sky</h3><a href="index.html#nosotros">Quiénes somos</a><a
+                href="mailto:contacto@c-sky.demo">Contáctanos</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>¿Necesitas ayuda?</h3><a href="pedido.html">Finalizar compra</a><a href="carrito.html">Carrito de
+                compra</a><a href="cuenta.html">Mi cuenta</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Compra por estilo</h3><a href="tops.html">Tops</a><a href="camisas.html">Camisas</a><a
+                href="shorts.html">Shorts</a><a href="vestidos.html">Vestidos</a>
+        </div>
+    </footer>
+    <p class="copyright">© 2026 C-Sky. Tienda de demostración educativa.</p>
+    <!-- Bootstrap Offcanvas: carrito rápido -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="panelCarrito" aria-labelledby="panelCarritoTitulo">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="panelCarritoTitulo">Tu carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div class="carrito-lista" data-carrito-lista></div>
+            <div class="mt-auto pt-3 border-top">
+                <div class="carrito-total"><span>Total</span><span data-total-carrito>$0.00</span></div>
+                <div class="d-grid gap-2">
+                    <a class="btn btn-dark" href="pedido.html" data-continuar-compra>Continuar compra</a>
+                    <a class="btn btn-outline-dark" href="carrito.html">Ver carrito completo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

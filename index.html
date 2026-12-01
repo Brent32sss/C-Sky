@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14232B">
+    <title>Inicio | C-Sky</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 (solo grid + utilidades, sin reboot para no alterar estilos propios) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Tailwind CSS (CDN): prefijo tw- y sin preflight para no chocar con estilos.css -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } };</script>
+    <link rel="stylesheet" href="Css/estilos.css">
+    <link rel="icon" type="image/png" href="img/fonicon.png">
+</head>
+
+<body>
+    <p class="aviso aviso-animado">Envío gratis por compras mayores a $80</p>
+    <header class="cabecera">
+        <a class="logo" href="index.html">
+            <img src="img/store.png" alt="Icono Tienda" class="icono-tienda jello-horizontal">
+            <span>C-SKY</span>
+        </a>
+        <button class="hamburguesa" id="btn-menu" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu"><span></span><span></span><span></span></button>
+        <nav class="menu" id="menu"><a href="index.html" data-nav="index.html">Inicio</a><a href="novedades.html"
+                data-nav="novedades.html">Novedades</a><a href="categorias.html"
+                data-nav="categorias.html">Categorías</a><a href="accesorios.html"
+                data-nav="accesorios.html">Camisas</a><a href="calzado.html" data-nav="calzado.html">Calzado</a>
+        </nav>
+        <div class="acciones-cabecera"><a class="icono-enlace" href="cuenta.html" aria-label="Mi cuenta"><span
+                    class="texto-cuenta">Mi cuenta</span> ♙</a><a class="icono-enlace" href="carrito.html"
+                data-bs-toggle="offcanvas" data-bs-target="#panelCarrito" aria-controls="panelCarrito"
+                aria-label="Carrito de compra">Carrito <span class="contador-carrito" data-contador-carrito>0</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="portada" id="inicio">
+            <div class="portada__fotos"><img src="img/vestido-mediodia.jpg" alt="Vestido de verano"><img
+                    src="img/camisa-brisa.jpg" alt="Camisa de lino"><img src="img/pantalon-lino.jpg"
+                    alt="Pantalón de lino"></div>
+            <div class="portada__texto">
+                <p>Verano 2026</p>
+                <h1>Nueva<br>colección</h1><a class="boton boton--claro cta-animado" href="novedades.html">Descubrir
+                    novedades</a>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="seccion-cabecera">
+                <p class="sobrelinea">Recién llegados</p>
+                <h2>Novedades de verano</h2>
+                <p>Descubre las prendas que acaban de llegar.</p>
+            </div>
+            <div class="categorias">
+                <a class="categoria" href="#novedades">
+                    <div class="categoria__video-media">
+                        <video autoplay muted loop playsinline preload="metadata" class="categoria__video">
+                            <source src="img/Top.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>Tops</h3>
+                    <span>Ver más</span>
+                </a>
+                <a class="categoria" href="#novedades">
+                    <div class="categoria__video-media">
+                        <video autoplay muted loop playsinline preload="metadata" class="categoria__video">
+                            <source src="img/short-playa.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>Bottoms</h3>
+                    <span> Ver más</span>
+
+                </a>
+                <a class="categoria" href="#novedades">
+                    <div class="categoria__video-media">
+                        <video autoplay muted loop playsinline preload="metadata" class="categoria__video">
+                            <source src="img/Vestido-playa.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>Vestidos</h3>
+                    <span> Ver más</span>
+                </a>
+                <a class="categoria" href="#novedades">
+                    <div class="categoria__video-media">
+                        <video autoplay muted loop playsinline preload="metadata" class="categoria__video">
+                            <source src="img/Gorro-playa.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>Accesorios</h3>
+                    <span> Ver más</span>
+                </a>
+            </div>
+            <div class="acciones-seccion"><a class="boton" href="novedades.html">Ver todas las novedades</a></div>
+        </section>
+
+        <section class="seccion seccion-categorias" id="categorias">
+            <div class="seccion-cabecera">
+                <p class="sobrelinea">Encuentra tu estilo</p>
+                <h2>Compra por categoría</h2>
+                <p>Explora nuestras colecciones y encuentra las prendas ideales para tus días de verano.</p>
+            </div>
+            <div class="categorias">
+                <a class="categoria" href="novedades.html">
+                    <div class="categoria__media"><img src="img/novedades.jpg" alt="Novedades de temporada"
+                            loading="lazy"><span class="categoria__etiqueta">Recién llegado</span></div>
+                    <h3>Novedades</h3><span>Lo último de la temporada ↗</span>
+                </a>
+                <a class="categoria" href="accesorios.html">
+                    <div class="categoria__media"><img src="img/gorra2.jpg" alt="Accesorios de verano" loading="lazy">
+                    </div>
+                    <h3>Accesorios</h3><span>Completa tu look ↗</span>
+                </a>
+                <a class="categoria" href="calzado.html">
+                    <div class="categoria__media"><img src="img/sandaliass.jpg" alt="Calzado de verano" loading="lazy">
+                    </div>
+                    <h3>Calzado</h3><span>Pasos cómodos ↗</span>
+                </a>
+                <a class="categoria" href="tops.html">
+                    <div class="categoria__media"><img src="img/Top2.jpg" alt="Tops de verano" loading="lazy"></div>
+                    <h3>Tops</h3><span>Prendas frescas ↗</span>
+                </a>
+                <a class="categoria" href="vestidos.html">
+                    <div class="categoria__media"><img src="img/Vestido2.jpg" alt="Vestidos de verano" loading="lazy">
+                    </div>
+                    <h3>Vestidos</h3><span>Looks ligeros ↗</span>
+                </a>
+                <a class="categoria" href="shorts.html">
+                    <div class="categoria__media"><img src="img/shorts.jpg" alt="Shorts de verano" loading="lazy"></div>
+                    <h3>Shorts</h3><span>Libertad para moverte ↗</span>
+                </a>
+                <a class="categoria" href="camisas.html">
+                    <div class="categoria__media"><img src="img/Camisa2.jpg" alt="Camisas frescas" loading="lazy"></div>
+                    <h3>Camisas</h3><span>Básicos para combinar ↗</span>
+                </a>
+                <a class="categoria" href="bottoms.html">
+                    <div class="categoria__media"><img src="img/pantalon.jpg" alt="Pantalones y prendas inferiores"
+                            loading="lazy"></div>
+                    <h3>Bottoms</h3><span>Pantalones y shorts ↗</span>
+                </a>
+            </div>
+            <div class="acciones-seccion"><a class="boton boton--borde" href="categorias.html">Ver todas las
+                    categorías</a></div>
+        </section>
+
+        <!-- Sección de Beneficios / Confianza -->
+        <section class="seccion-beneficios">
+            <div class="beneficios-contenedor">
+                <div class="beneficios-cabecera">
+                    <p class="sobrelinea-peque">¿Por qué elegirnos?</p>
+                    <h2>Tu compra, en buenas manos</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="beneficio-item col-12 col-sm-6 col-lg-3">
+                        <div class="beneficio-icono icono-animado">🏪</div>
+                        <h4>Retiro en tienda GRATIS</h4>
+                        <p>En nuestras tiendas asociadas</p>
+                    </div>
+                    <div class="beneficio-item col-12 col-sm-6 col-lg-3">
+                        <div class="beneficio-icono icono-animado">📦</div>
+                        <h4>Envío a nivel nacional</h4>
+                        <p>Llegamos a todo el país</p>
+                    </div>
+                    <div class="beneficio-item col-12 col-sm-6 col-lg-3">
+                        <div class="beneficio-icono icono-animado">🛡️</div>
+                        <h4>Productos 100% originales</h4>
+                        <p>Tus marcas favoritas garantizadas</p>
+                    </div>
+                    <div class="beneficio-item col-12 col-sm-6 col-lg-3">
+                        <div class="beneficio-icono icono-animado">🔄</div>
+                        <h4>Cambios</h4>
+                        <p>Sin complicaciones</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Sección de Banners de Ofertas y Colecciones -->
+        <section class="seccion">
+            <div class="seccion-cabecera">
+                <p class="sobrelinea">Promociones de temporada</p>
+                <h2>Ofertas Destacadas</h2>
+                <p>Aprovecha los descuentos exclusivos por tiempo limitado.</p>
+            </div>
+            <div class="grid-promos">
+                <article class="tarjeta-promo tarjeta-promo--1 banner-flotante">
+                    <div class="tarjeta-promo__contenido">
+                        <p class="tarjeta-promo__sub">Tu outfit de verano</p>
+                        <h3>Hasta <br><strong>50%</strong> <span class="dscto-texto">DSCTO</span></h3>
+                        <a class="boton boton--claro" href="novedades.html">Comprar ahora →</a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-promo tarjeta-promo--2 banner-flotante">
+                    <div class="tarjeta-promo__contenido">
+                        <p class="tarjeta-promo__sub">Sandalias playeras</p>
+                        <h3>Desde <br><span class="precio-resaltado">S/ 29.90</span></h3>
+                        <a class="boton boton--claro" href="calzado.html">Comprar ahora →</a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-promo tarjeta-promo--3 banner-flotante">
+                    <div class="tarjeta-promo__contenido">
+                        <p class="tarjeta-promo__sub">Estilo urbano</p>
+                        <h3>Desde <br><span class="precio-resaltado">S/ 29.90</span></h3>
+                        <a class="boton boton--claro" href="novedades.html">Comprar ahora →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Bootstrap Accordion: preguntas frecuentes -->
+        <section class="seccion" id="faq">
+            <div class="seccion-cabecera">
+                <p class="sobrelinea">Ayuda</p>
+                <h2>Preguntas frecuentes</h2>
+                <p>Resuelve tus dudas sobre compras, envíos, tallas y devoluciones.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion faq-csky" id="faqCsky">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true"
+                                    aria-controls="faq1">¿Cómo compro en C-Sky?</button></h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqCsky">
+                                <div class="accordion-body">Elige una prenda, selecciona talla y color, agrégala al
+                                    carrito y continúa con tu compra. Puedes revisar el carrito desde el panel lateral
+                                    sin salir de la página.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false"
+                                    aria-controls="faq2">¿Cuánto tarda mi envío?</button></h3>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqCsky">
+                                <div class="accordion-body">En esta demostración los envíos llegan en 2 a 5 días
+                                    hábiles. Las compras mayores a $80 tienen envío gratis.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false"
+                                    aria-controls="faq3">¿Cómo elijo mi talla?</button></h3>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqCsky">
+                                <div class="accordion-body">Las prendas están disponibles en S, M, L y XL, el calzado de
+                                    la 36 a la 40 y los accesorios en talla única. Si dudas entre dos tallas, elige la
+                                    mayor para un ajuste más holgado.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false"
+                                    aria-controls="faq5">¿Qué métodos de pago aceptan?</button></h3>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqCsky">
+                                <div class="accordion-body">En esta demostración no se realizan pagos reales. En una
+                                    tienda en funcionamiento se aceptarían tarjetas de crédito y débito, transferencias
+                                    y billeteras digitales. Información de demostración.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false"
+                                    aria-controls="faq4">¿Puedo cambiar o devolver una prenda?</button></h3>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqCsky">
+                                <div class="accordion-body">Sí. Tienes 7 días para solicitar un cambio o devolución, con
+                                    la prenda sin uso y con su etiqueta. Información de demostración.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="banda">
+            <h2>Tu verano, tu estilo</h2>
+            <p>Crea una cuenta de prueba para simular una experiencia de compra más cómoda.</p><a class="boton"
+                href="cuenta.html">Crear una cuenta</a>
+        </section>
+    </main>
+    <footer class="pie">
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Acerca de C-Sky</h3><a href="index.html#nosotros">Quiénes somos</a><a
+                href="mailto:contacto@c-sky.demo">Contáctanos</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>¿Necesitas ayuda?</h3><a href="pedido.html">Finalizar compra</a><a href="carrito.html">Carrito de
+                compra</a><a href="cuenta.html">Mi cuenta</a>
+        </div>
+        <div class="tw-flex tw-flex-col tw-gap-1">
+            <h3>Compra por estilo</h3><a href="tops.html">Tops</a><a href="camisas.html">Camisas</a><a
+                href="shorts.html">Shorts</a><a href="vestidos.html">Vestidos</a>
+        </div>
+    </footer>
+    <p class="copyright">© 2026 C-Sky. Tienda de demostración educativa.</p>
+    <!-- Bootstrap Offcanvas: carrito rápido -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="panelCarrito" aria-labelledby="panelCarritoTitulo">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="panelCarritoTitulo">Tu carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div class="carrito-lista" data-carrito-lista></div>
+            <div class="mt-auto pt-3 border-top">
+                <div class="carrito-total"><span>Total</span><span data-total-carrito>$0.00</span></div>
+                <div class="d-grid gap-2">
+                    <a class="btn btn-dark" href="pedido.html" data-continuar-compra>Continuar compra</a>
+                    <a class="btn btn-outline-dark" href="carrito.html">Ver carrito completo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>
